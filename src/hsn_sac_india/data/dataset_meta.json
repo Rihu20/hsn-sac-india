@@ -1,0 +1,10 @@
+{
+  "dataset": "hsn_sac.csv",
+  "version": "2026.11.27-starter",
+  "starter": true,
+  "code_count": 210,
+  "source": "Harmonized System chapter/heading titles (WCO HS 2022 as adopted in Customs Tariff Act, 1975 First Schedule) and SAC scheme of classification (Annexure to Notification 11/2017-Central Tax (Rate)). Descriptions are abridged.",
+  "coverage": "STARTER SET: all HS chapters 01-98 + common 4-digit headings + common SAC codes (210 codes). Run scripts/update_dataset.py with the official GST portal HSN master to load the full list; the script sets starter=false.",
+  "official_master": "GST portal (www.gst.gov.in) > Search Taxpayer/HSN > Search HSN/SAC > download the HSN/SAC master Excel (exact link changes; see VERIFY.md)",
+  "last_verified": "2026-11-27"
+}

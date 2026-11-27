@@ -1,0 +1,211 @@
+code,type,description,keywords
+01,HSN,Live animals,animals livestock cattle poultry
+02,HSN,Meat and edible meat offal,meat chicken mutton
+03,HSN,"Fish and crustaceans, molluscs and other aquatic invertebrates",fish prawns seafood
+04,HSN,"Dairy produce; birds' eggs; natural honey; edible products of animal origin",dairy milk eggs honey
+0401,HSN,"Milk and cream, not concentrated nor containing added sugar",milk cream fresh
+0402,HSN,"Milk and cream, concentrated or containing added sugar",milk powder condensed
+0405,HSN,Butter and other fats and oils derived from milk; dairy spreads,butter ghee
+0406,HSN,Cheese and curd,cheese paneer curd
+05,HSN,"Products of animal origin, not elsewhere specified",animal products
+06,HSN,"Live trees and other plants; bulbs, roots; cut flowers and ornamental foliage",plants flowers nursery
+07,HSN,Edible vegetables and certain roots and tubers,vegetables potato onion
+0713,HSN,"Dried leguminous vegetables, shelled (pulses)",pulses dal lentils
+08,HSN,Edible fruit and nuts; peel of citrus fruit or melons,fruit nuts dry fruits
+0801,HSN,"Coconuts, Brazil nuts and cashew nuts",coconut cashew
+09,HSN,"Coffee, tea, mate and spices",coffee tea spices
+0901,HSN,Coffee,coffee beans
+0902,HSN,"Tea, whether or not flavoured",tea chai
+0904,HSN,Pepper; dried or crushed capsicum or pimenta,pepper chilli
+10,HSN,Cereals,cereals grain
+1001,HSN,Wheat and meslin,wheat gehun
+1006,HSN,Rice,rice chawal paddy
+11,HSN,"Products of the milling industry; malt; starches; inulin; wheat gluten",flour atta maida
+1101,HSN,Wheat or meslin flour,atta flour maida
+12,HSN,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit",oilseeds seeds
+13,HSN,"Lac; gums, resins and other vegetable saps and extracts",lac gum resin
+14,HSN,Vegetable plaiting materials; vegetable products not elsewhere specified,bamboo plaiting
+15,HSN,Animal or vegetable fats and oils and their cleavage products,oil edible oil fats
+16,HSN,"Preparations of meat, fish, crustaceans or molluscs",sausages canned meat
+17,HSN,Sugars and sugar confectionery,sugar
+1701,HSN,Cane or beet sugar and chemically pure sucrose,sugar cheeni
+1704,HSN,Sugar confectionery (including white chocolate) not containing cocoa,candy toffee sweets
+18,HSN,Cocoa and cocoa preparations,cocoa chocolate
+19,HSN,"Preparations of cereals, flour, starch or milk; pastrycooks' products",bakery biscuits
+1905,HSN,"Bread, pastry, cakes, biscuits and other bakers' wares",bread biscuits cake
+20,HSN,"Preparations of vegetables, fruit, nuts or other parts of plants",jam pickle juice
+21,HSN,Miscellaneous edible preparations,food preparations namkeen
+2106,HSN,Food preparations not elsewhere specified or included,food preparation
+22,HSN,"Beverages, spirits and vinegar",beverages drinks
+2201,HSN,"Waters, including natural or artificial mineral waters and aerated waters, not sweetened",mineral water packaged drinking water
+2202,HSN,"Waters, including mineral and aerated waters, containing added sugar or flavour",aerated drinks soft drinks cola
+23,HSN,Residues and waste from the food industries; prepared animal fodder,cattle feed fodder
+24,HSN,Tobacco and manufactured tobacco substitutes,tobacco
+2402,HSN,"Cigars, cheroots, cigarillos and cigarettes",cigarettes cigars
+25,HSN,"Salt; sulphur; earths and stone; plastering materials, lime and cement",salt cement stone
+2523,HSN,Portland cement and similar hydraulic cements,cement
+26,HSN,"Ores, slag and ash",ore
+27,HSN,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",fuel coal oil
+2710,HSN,Petroleum oils and oils obtained from bituminous minerals (other than crude),petrol diesel lubricants
+28,HSN,Inorganic chemicals; compounds of precious metals and rare-earth metals,chemicals inorganic
+29,HSN,Organic chemicals,chemicals organic
+30,HSN,Pharmaceutical products,medicines pharma
+3004,HSN,Medicaments in measured doses or packed for retail sale,medicine tablets drugs
+31,HSN,Fertilisers,fertiliser urea
+32,HSN,"Tanning or dyeing extracts; dyes, pigments, paints and varnishes; putty; inks",paint ink dye
+33,HSN,"Essential oils and resinoids; perfumery, cosmetic or toilet preparations",cosmetics perfume
+3304,HSN,Beauty or make-up preparations and preparations for the care of the skin,cosmetics cream makeup
+3305,HSN,Preparations for use on the hair,shampoo hair oil
+34,HSN,"Soap, organic surface-active agents, washing preparations, lubricating preparations, waxes, candles",soap detergent candles
+3401,HSN,Soap; organic surface-active products in the form of bars or cakes,soap bathing soap
+3402,HSN,Organic surface-active agents; washing and cleaning preparations,detergent washing powder
+35,HSN,Albuminoidal substances; modified starches; glues; enzymes,glue adhesive
+36,HSN,Explosives; pyrotechnic products; matches,matches fireworks
+37,HSN,Photographic or cinematographic goods,photographic film
+38,HSN,Miscellaneous chemical products,chemical products
+39,HSN,Plastics and articles thereof,plastic
+3923,HSN,"Articles for the conveyance or packing of goods, of plastics",plastic bags packing containers
+3926,HSN,Other articles of plastics,plastic articles
+40,HSN,Rubber and articles thereof,rubber
+4011,HSN,"New pneumatic tyres, of rubber",tyres tires
+41,HSN,Raw hides and skins (other than furskins) and leather,leather hides
+42,HSN,Articles of leather; saddlery and harness; travel goods; handbags,bags leather goods
+4202,HSN,"Trunks, suitcases, handbags, wallets and similar containers",bag suitcase wallet
+43,HSN,Furskins and artificial fur; manufactures thereof,fur
+44,HSN,Wood and articles of wood; wood charcoal,wood timber plywood
+45,HSN,Cork and articles of cork,cork
+46,HSN,Manufactures of straw or other plaiting materials; basketware and wickerwork,basket
+47,HSN,Pulp of wood or other fibrous cellulosic material; recovered paper,pulp waste paper
+48,HSN,Paper and paperboard; articles of paper pulp,paper
+4819,HSN,"Cartons, boxes, cases, bags and other packing containers of paper",cartons boxes corrugated
+4820,HSN,"Registers, account books, note books, diaries and similar articles",notebook register diary
+49,HSN,"Printed books, newspapers, pictures and other products of the printing industry",books printing
+4901,HSN,"Printed books, brochures, leaflets and similar printed matter",books textbook
+4902,HSN,"Newspapers, journals and periodicals",newspaper magazine
+50,HSN,Silk,silk
+51,HSN,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",wool
+52,HSN,Cotton,cotton yarn fabric
+5208,HSN,"Woven fabrics of cotton, containing 85% or more by weight of cotton",cotton fabric cloth
+53,HSN,Other vegetable textile fibres; paper yarn and woven fabrics of paper yarn,jute
+54,HSN,Man-made filaments,polyester nylon filament
+55,HSN,Man-made staple fibres,viscose staple fibre
+56,HSN,"Wadding, felt and nonwovens; special yarns; twine, cordage, ropes",rope nonwoven
+57,HSN,Carpets and other textile floor coverings,carpet rug
+58,HSN,Special woven fabrics; tufted textile fabrics; lace; tapestries,lace embroidery
+59,HSN,"Impregnated, coated, covered or laminated textile fabrics",coated fabric
+60,HSN,Knitted or crocheted fabrics,knitted fabric
+61,HSN,"Articles of apparel and clothing accessories, knitted or crocheted",garments hosiery
+6109,HSN,"T-shirts, singlets and other vests, knitted or crocheted",t-shirt tshirt vest
+62,HSN,"Articles of apparel and clothing accessories, not knitted or crocheted",garments clothing readymade
+6203,HSN,"Men's or boys' suits, jackets, trousers and shorts, not knitted",trousers suits menswear
+6204,HSN,"Women's or girls' suits, dresses, skirts and trousers, not knitted",dresses womenswear kurti
+63,HSN,Other made up textile articles; sets; worn clothing; rags,bedsheets curtains towels
+64,HSN,"Footwear, gaiters and the like; parts of such articles",footwear shoes
+6403,HSN,Footwear with outer soles of rubber/plastics/leather and uppers of leather,shoes leather footwear
+65,HSN,Headgear and parts thereof,caps hats
+66,HSN,"Umbrellas, sun umbrellas, walking-sticks, seat-sticks, whips",umbrella
+67,HSN,Prepared feathers and down; artificial flowers; articles of human hair,artificial flowers wigs
+68,HSN,"Articles of stone, plaster, cement, asbestos, mica or similar materials",stone articles granite marble
+69,HSN,Ceramic products,ceramic tiles sanitaryware
+6907,HSN,"Ceramic flags and paving, hearth or wall tiles",tiles floor tiles
+70,HSN,Glass and glassware,glass
+71,HSN,"Natural or cultured pearls, precious stones, precious metals, imitation jewellery; coin",jewellery gold silver diamond
+7108,HSN,"Gold (including gold plated with platinum), unwrought or semi-manufactured",gold bullion
+7113,HSN,Articles of jewellery and parts thereof of precious metal,jewellery ornaments
+72,HSN,Iron and steel,steel iron
+7208,HSN,"Flat-rolled products of iron or non-alloy steel, hot-rolled",steel sheets hr coil
+73,HSN,Articles of iron or steel,steel articles
+7308,HSN,Structures and parts of structures of iron or steel,steel structures fabrication
+7323,HSN,"Table, kitchen or other household articles of iron or steel",utensils steel kitchenware
+74,HSN,Copper and articles thereof,copper
+75,HSN,Nickel and articles thereof,nickel
+76,HSN,Aluminium and articles thereof,aluminium aluminum
+7615,HSN,"Table, kitchen or other household articles of aluminium",aluminium utensils
+77,HSN,(Reserved for possible future use in the Harmonized System),reserved
+78,HSN,Lead and articles thereof,lead
+79,HSN,Zinc and articles thereof,zinc
+80,HSN,Tin and articles thereof,tin
+81,HSN,Other base metals; cermets; articles thereof,base metals
+82,HSN,"Tools, implements, cutlery, spoons and forks, of base metal",tools cutlery
+83,HSN,Miscellaneous articles of base metal,locks hardware
+84,HSN,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",machinery machines
+8414,HSN,"Air or vacuum pumps, air or other gas compressors and fans",fan compressor pump
+8415,HSN,Air conditioning machines,air conditioner ac
+8418,HSN,"Refrigerators, freezers and other refrigerating or freezing equipment",refrigerator fridge freezer
+8443,HSN,Printing machinery; printers and copying machines,printer copier
+8450,HSN,Household or laundry-type washing machines,washing machine
+8471,HSN,Automatic data processing machines and units thereof (computers),computer laptop desktop pc
+8473,HSN,Parts and accessories of computers and office machines,computer parts accessories
+85,HSN,Electrical machinery and equipment and parts thereof; sound and television recorders,electrical electronics
+8504,HSN,"Electrical transformers, static converters (for example rectifiers) and inductors",transformer ups inverter charger
+8507,HSN,Electric accumulators including separators therefor,battery batteries
+8516,HSN,"Electric water heaters, hair dryers, electric irons, microwave ovens",geyser iron microwave
+8517,HSN,"Telephone sets, including smartphones and other telephones for cellular networks",mobile phone smartphone
+8528,HSN,"Monitors and projectors; reception apparatus for television",tv television monitor projector
+8541,HSN,"Semiconductor devices; light-emitting diodes; photovoltaic cells",led solar cell semiconductor
+8544,HSN,"Insulated wire, cable and other insulated electric conductors",wire cable
+86,HSN,Railway or tramway locomotives and rolling-stock and parts thereof,railway
+87,HSN,"Vehicles other than railway or tramway rolling-stock, and parts and accessories",vehicles automobile
+8703,HSN,Motor cars and other motor vehicles principally designed for transport of persons,car motor car suv
+8711,HSN,Motorcycles (including mopeds) and cycles fitted with an auxiliary motor,motorcycle bike scooter
+8712,HSN,"Bicycles and other cycles (including delivery tricycles), not motorised",bicycle cycle
+88,HSN,"Aircraft, spacecraft, and parts thereof",aircraft drone
+89,HSN,"Ships, boats and floating structures",ship boat
+90,HSN,"Optical, photographic, measuring, checking, precision, medical or surgical instruments",instruments optical medical
+9018,HSN,"Instruments and appliances used in medical, surgical, dental or veterinary sciences",medical instruments surgical
+91,HSN,Clocks and watches and parts thereof,watch clock
+92,HSN,Musical instruments; parts and accessories,musical instruments guitar
+93,HSN,Arms and ammunition; parts and accessories thereof,arms ammunition
+94,HSN,"Furniture; bedding, mattresses, cushions; lamps and lighting fittings; prefabricated buildings",furniture mattress
+9403,HSN,Other furniture and parts thereof,furniture table chair
+9405,HSN,Luminaires and lighting fittings including searchlights and spotlights,lights lamps led lights
+95,HSN,"Toys, games and sports requisites; parts and accessories",toys games sports
+9503,HSN,"Tricycles, scooters and similar wheeled toys; dolls; other toys; puzzles",toys dolls
+96,HSN,Miscellaneous manufactured articles,miscellaneous articles
+9608,HSN,"Ball point pens; felt tipped pens and markers; fountain pens",pen ballpen marker
+9619,HSN,"Sanitary towels (pads) and tampons, napkins and napkin liners for babies",sanitary napkins diapers
+97,HSN,"Works of art, collectors' pieces and antiques",art antiques paintings
+98,HSN,"Project imports; laboratory chemicals; passengers' baggage; personal importations",project imports baggage
+9954,SAC,Construction services,construction works contract building
+9961,SAC,Services in wholesale trade,wholesale trading commission agent
+9962,SAC,Services in retail trade,retail
+9963,SAC,"Accommodation, food and beverage services",hotel restaurant catering
+9964,SAC,Passenger transport services,passenger transport cab taxi bus
+9965,SAC,Goods transport services,goods transport gta freight trucking
+9966,SAC,Rental services of transport vehicles with operators,vehicle hire cab rental
+9967,SAC,Supporting services in transport,cargo handling warehousing
+9968,SAC,Postal and courier services,courier postal
+9969,SAC,"Electricity, gas, water and other distribution services",electricity distribution
+9971,SAC,Financial and related services,banking financial insurance
+9972,SAC,Real estate services,real estate rent property
+997212,SAC,Rental or leasing services involving own or leased non-residential property,commercial rent office rent
+9973,SAC,"Leasing or rental services with or without operator",leasing rental equipment
+9981,SAC,Research and development services,research development
+9982,SAC,Legal and accounting services,legal accounting ca advocate
+998221,SAC,Financial auditing services,audit statutory audit
+998222,SAC,Accounting and bookkeeping services,accounting bookkeeping
+998231,SAC,Corporate tax consulting and preparation services,tax consulting tax return
+998232,SAC,Individual tax preparation and planning services,income tax return itr
+9983,SAC,"Other professional, technical and business services",professional services consulting
+998311,SAC,Management consulting and management services,management consulting
+998313,SAC,Information technology (IT) consulting and support services,it consulting it support
+998314,SAC,Information technology (IT) design and development services,software development website app
+998315,SAC,Hosting and information technology (IT) infrastructure provisioning services,hosting cloud server
+998361,SAC,Advertising services,advertising ads marketing
+9984,SAC,"Telecommunications, broadcasting and information supply services",telecom internet broadband
+9985,SAC,Support services,manpower security cleaning
+998513,SAC,Contract staffing services,manpower supply staffing
+9986,SAC,"Support services to agriculture, hunting, forestry, fishing, mining and utilities",agriculture support
+9987,SAC,"Maintenance, repair and installation (except construction) services",repair maintenance installation amc
+998713,SAC,Maintenance and repair services of computers and peripheral equipment,computer repair amc
+9988,SAC,Manufacturing services on physical inputs (goods) owned by others,job work
+9989,SAC,"Other manufacturing services; publishing, printing and reproduction services",printing publishing
+9991,SAC,Public administration and other services provided to the community as a whole,government services
+9992,SAC,Education services,education coaching school tuition
+9993,SAC,Human health and social care services,hospital health medical doctor
+9994,SAC,"Sewage and waste collection, treatment and disposal and other environmental protection services",waste sewage
+9995,SAC,Services of membership organisations,membership club association
+9996,SAC,"Recreational, cultural and sporting services",entertainment sports events
+9997,SAC,Other services,laundry beauty parlour
+9998,SAC,Domestic services,domestic household help
+9999,SAC,Services provided by extraterritorial organisations and bodies,extraterritorial

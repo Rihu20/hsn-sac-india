@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "description": "List of GST rate snapshots. Each file applies from its effective_from date until the next one. Rates are matched by longest HSN/SAC prefix.",
+    "last_verified": "2026-11-27"
+  },
+  "versions": [
+    {"file": "gst_rates_2017-07-01.json", "effective_from": "2017-07-01"},
+    {"file": "gst_rates_2025-09-22.json", "effective_from": "2025-09-22"}
+  ],
+  "disclaimer": "GST rates depend on the exact 8-digit tariff item, description, conditions, value thresholds and exemption notifications. These files are a convenience summary at heading level, are NOT legal advice, and may be incomplete or out of date. Always confirm against the CBIC rate notifications (cbic-gst.gov.in) before invoicing."
+}

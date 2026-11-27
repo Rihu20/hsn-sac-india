@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "description": "HSN digit requirements and search settings.",
+    "source": "Notification 78/2020-Central Tax dated 15-Oct-2020 (HSN digits in tax invoices from 01-Apr-2021); Notification 90/2020-CT; GSTN advisories on Table 12 HSN validation (Phase-III, 2025)",
+    "last_verified": "2026-11-27"
+  },
+  "hsn_digit_rules": [
+    {"aato_from_crore": 0, "aato_to_crore": 5, "min_digits": 4, "b2c_optional": true,
+     "note": "AATO up to Rs 5 crore: 4 digits mandatory on B2B invoices; optional on B2C invoices"},
+    {"aato_from_crore": 5, "aato_to_crore": null, "min_digits": 6, "b2c_optional": false,
+     "note": "AATO above Rs 5 crore: 6 digits mandatory on all invoices"}
+  ],
+  "max_digits": 8,
+  "allowed_lengths": [2, 4, 6, 8],
+  "sac_prefix": "99",
+  "search": {"default_limit": 10, "fuzzy_cutoff": 0.75}
+}

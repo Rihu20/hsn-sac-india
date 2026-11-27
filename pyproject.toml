@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hsn-sac-india"
+version = "0.1.0"
+description = "Search Indian HSN/SAC codes by prefix or fuzzy keyword, check HSN digit rules, and look up versioned GST rates."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Himanshu Dhyani" }]
+keywords = ["hsn", "sac", "gst", "india", "hsn code", "gst rate", "tariff"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = []
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.0"]
+dev = ["pytest>=7", "openpyxl>=3.0"]
+
+[project.scripts]
+hsn-sac = "hsn_sac_india.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Rihu20/hsn-sac-india"
+Issues = "https://github.com/Rihu20/hsn-sac-india/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hsn_sac_india = ["data/*.json", "data/*.csv", "data/rates/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
